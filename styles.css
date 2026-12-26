@@ -571,6 +571,7 @@ footer{
   max-width:680px;
 }
 .cs-list li::before{content:'—';position:absolute;left:0;color:var(--accent-deep);}
+.cs-list--dot li::before{content:'•';}
 .cs-list li strong{color:var(--ink);font-weight:600;}
 
 .cs-steps{margin-top:8px;}
@@ -783,6 +784,7 @@ footer{
   color:var(--ink);
   max-width:740px;
 }
+.cs-summary--spaced p + p{margin-top:20px;}
 
 .cs-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px;}
 .cs-tag{
